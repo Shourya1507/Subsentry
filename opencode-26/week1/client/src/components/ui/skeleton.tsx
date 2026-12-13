@@ -8,7 +8,7 @@ export function Skeleton({ className, ...props }: SkeletonProps) {
     <div
       aria-hidden="true"
       className={cn(
-        'animate-pulse motion-reduce:animate-none rounded-md bg-[#1a1a1a]',
+        'animate-pulse motion-reduce:animate-none rounded-md bg-zinc-800',
         className
       )}
       {...props}

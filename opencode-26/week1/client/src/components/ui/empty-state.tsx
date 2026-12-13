@@ -21,14 +21,14 @@ export function EmptyState({
     <div
       role="status"
       className={cn(
-        'flex flex-col items-center justify-center text-center rounded-xl border border-[#1a1a1a] bg-[#0f0f0f] px-6 py-10',
+        'flex flex-col items-center justify-center text-center rounded-xl border border-[#262626] bg-[#141414] px-6 py-10',
         className
       )}
     >
       {Icon && (
         <div
           aria-hidden="true"
-          className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#1a1a1a] text-gray-400"
+          className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#222222] text-gray-300"
         >
           <Icon className="h-6 w-6" />
         </div>
